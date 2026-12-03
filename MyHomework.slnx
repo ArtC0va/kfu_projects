@@ -34,4 +34,7 @@
     <Project Path="Homework9/task1/task1.csproj" />
     <Project Path="Homework9/task2/task2.csproj" />
   </Folder>
+  <Folder Name="/Homework10/">
+    <Project Path="Homework10/task2/task2.csproj" />
+  </Folder>
 </Solution>
